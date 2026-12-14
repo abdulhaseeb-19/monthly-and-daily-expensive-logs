@@ -1,0 +1,6 @@
+{
+  "name": "Rozana — Daily Expense Tracker",
+  "description": "A clean daily expense tracker and personal ledger to log daily spending, monitor category budgets, and analyze spending trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
